@@ -48,7 +48,7 @@ function isEqual(a, b) {
   return JSON.stringify(a) === JSON.stringify(b);
 }
 
-export function msToHhMmSs(ms) {
+function msToHhMmSs(ms) {
   const totalSeconds = Math.floor(ms / 1000);
 
   const hours = Math.floor(totalSeconds / 3600);

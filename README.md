@@ -1,10 +1,10 @@
 # js-ytils
 
 ```
-https://cdn.jsdelivr.net/gh/roman-smolnyk/js-ytils@v0.2.0/ytils.js
+https://cdn.jsdelivr.net/gh/roman-smolnyk/js-ytils@v0.2.1/ytils.js
 ```
 ```
-https://cdn.jsdelivr.net/gh/roman-smolnyk/js-ytils@v0.2.0/ytils.min.js
+https://cdn.jsdelivr.net/gh/roman-smolnyk/js-ytils@v0.2.1/ytils.min.js
 ```
 
 
