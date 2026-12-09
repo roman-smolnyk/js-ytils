@@ -3,14 +3,14 @@
   "version": "0.2.3",
   "private": false,
   "type": "module",
-  "main": "./dist/js-ytils.umd.js",
+  "main": "./dist/js-ytils.umd.cjs",
   "module": "./dist/js-ytils.js",
   "types": "./dist/index.d.ts",
   "exports": {
     ".": {
       "types": "./dist/index.d.ts",
       "import": "./dist/js-ytils.js",
-      "require": "./dist/js-ytils.umd.js"
+      "require": "./dist/js-ytils.umd.cjs"
     }
   },
   "files": [
@@ -20,7 +20,8 @@
   "scripts": {
     "dev": "vite",
     "build": "vite build",
-    "preview": "vite preview"
+    "preview": "vite preview",
+    "prepublishOnly": "npm run build"
   },
   "devDependencies": {
     "@typescript/typescript6": "^6.0.2",
