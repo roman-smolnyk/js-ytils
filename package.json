@@ -1,0 +1,31 @@
+{
+  "name": "js-ytils",
+  "version": "0.2.2",
+  "private": false,
+  "type": "module",
+  "main": "./dist/js-ytils.umd.js",
+  "module": "./dist/js-ytils.js",
+  "types": "./dist/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "import": "./dist/js-ytils.js",
+      "require": "./dist/js-ytils.umd.js"
+    }
+  },
+  "files": [
+    "dist"
+  ],
+  "license": "MIT",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview"
+  },
+  "devDependencies": {
+    "@typescript/typescript6": "^6.0.2",
+    "typescript": "^7.0.2",
+    "vite": "^8.4.0",
+    "vite-plugin-dts": "^5.1.2"
+  }
+}

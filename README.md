@@ -1,15 +1,21 @@
 # js-ytils
 
-```
-https://cdn.jsdelivr.net/gh/roman-smolnyk/js-ytils@v0.2.1/ytils.js
-```
-```
-https://cdn.jsdelivr.net/gh/roman-smolnyk/js-ytils@v0.2.1/ytils.min.js
+Lightweight, zero-dependency JavaScript utility functions with full TypeScript (JSDoc) support.
+
+## Installation
+
+```bash
+npm install js-ytils
 ```
 
+### CDN (Browser)
 
-## ToDO
+```html
+<!-- ES Module -->
+<script type="module">
+  import { copyToClipboard } from 'https://cdn.jsdelivr.net/npm/js-ytils@latest/dist/js-ytils.js';
+</script>
 
-- Add copy to clipboard
-- Add IsIframe
-- 
+<!-- UMD (Global window.Ytils) -->
+<script src="https://cdn.jsdelivr.net/npm/js-ytils@latest/dist/js-ytils.umd.cjs"></script>
+```
