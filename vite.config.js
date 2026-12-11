@@ -9,6 +9,7 @@ export default defineConfig({
       name: "Ytils",
       fileName: "js-ytils",
     },
+    minify: false, // Keep library readable; downstream bundlers will minify it anyway
     sourcemap: true,
     emptyOutDir: true,
     rollupOptions: {},
