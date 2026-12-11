@@ -1,6 +1,6 @@
 {
   "name": "js-ytils",
-  "version": "0.2.3",
+  "version": "0.2.4",
   "private": false,
   "type": "module",
   "main": "./dist/js-ytils.umd.cjs",
