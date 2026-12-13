@@ -235,28 +235,29 @@ function throttle(fn, delay) {
 }
 
 /**
- * Calls a predicate until it returns a truthy value or the timeout expires.
+ * Polls `fn` until it returns a truthy value or `timeout` ms elapses.
+ *
  * @template T
  * @param {() => T | Promise<T>} fn
- * @param {{ timeout?: number, interval?: number }} [options]
- * @returns {Promise<Awaited<T>|undefined>}
+ * @param {{ timeout?: number, interval?: number, ignoreErrors?: boolean }} [options]
+ * @returns {Promise<T | undefined>}
  */
-async function waitUntil(fn, { timeout = 5000, interval = 250 } = {}) {
-  const startTime = Date.now();
+async function waitUntil(fn, { timeout = 5000, interval = 250, ignoreErrors = true } = {}) {
+  const deadline = Date.now() + timeout;
 
-  while (Date.now() - startTime < timeout) {
+  while (true) {
     try {
       const result = await fn();
       if (result) return result;
-    } catch (e) {
-      console.error(e);
+    } catch (err) {
+      if (!ignoreErrors) throw err;
     }
 
-    // Wait for the next interval
-    await new Promise((resolve) => setTimeout(resolve, interval));
-  }
+    const remaining = deadline - Date.now();
+    if (remaining <= 0) return undefined;
 
-  return undefined; // Timed out
+    await new Promise((resolve) => setTimeout(resolve, Math.min(interval, remaining)));
+  }
 }
 
 export {
